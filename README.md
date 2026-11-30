@@ -36,7 +36,7 @@ It implements several explicit and implicit integration methods on top of a comm
 ## Technologies
 * Unity
 * C#
-* Math.NET Numerics
+* [Math.NET Numerics](https://numerics.mathdotnet.com/)
 
 ## Usage
 * Open the project with Unity
