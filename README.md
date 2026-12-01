@@ -4,7 +4,7 @@
 
 ## Overview
 Physically based simulation of mass-spring systems in Unity (C#), from simple node and spring setups to full cloth built from triangle meshes. 
-It implements several explicit and implicit integration methods on top of a common multidimensional state formulation, so their stability and behavior can be compared directly.
+It implements several **explicit and implicit integration methods** on top of a common multidimensional state formulation, so their stability and behavior can be compared directly.
 
 ## Features
 ### Mass-spring model
