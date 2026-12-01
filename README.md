@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: February 11, 2026
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 Physically based simulation of mass-spring systems in Unity (C#), from simple node and spring setups to full cloth built from triangle meshes. 
